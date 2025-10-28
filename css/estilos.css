@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f8f8;
+  font-family: Arial, sans-serif;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.encabezado {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
+.cuerpo {
+  flex: 1;
+  padding: 50px;
+  color: #000000;
+  text-align: justify;
+}
+
+.pie {
+  background-color: #bfbfbf;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
